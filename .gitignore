@@ -1,0 +1,10 @@
+build-vs2022/
+build-vs2022-icon/
+build/
+.vs/
+*.vcxproj.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.exe
